@@ -2,6 +2,7 @@
 https://github.com/aqzt/kjyw/blob/master/disk/auto_fdisk.sh
 
 适用场景：一块硬盘，只分系统分区，存在部分未划分空间的情况。
+-----------------------------------------------------------------------------
 centos6.8下测试：
 [root@centos6c ~]# 
 [root@centos6c ~]# 
@@ -92,7 +93,7 @@ tmpfs           499M     0  499M   0% /dev/shm
 /dev/sda5        12G   30M   11G   1% /data
 [root@centos6c ~]#
 
-
+-----------------------------------------------------------------------------
 centos7.2下测试：
 [root@centos7a ~]# 
 [root@centos7a ~]# 
