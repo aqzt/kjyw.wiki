@@ -5,20 +5,20 @@ https://github.com/aqzt/kjyw/blob/master/redis/install.sh
 1.上传脚本到服务器
 !https://aqzt.com/data/attachment/forum/201609/02/130200anrp0lyr0nypzkpp.png!:https://aqzt.com/thread-147-1-1.html
 2.编译安装redis
-
+!https://aqzt.com/data/attachment/forum/201609/02/130201wgvpv6g8zwipnzy5.png!:https://aqzt.com/thread-147-1-1.html
 3.安装完成
-
+!https://aqzt.com/data/attachment/forum/201609/02/130201lssbvmls0uwktwwo.png!:https://aqzt.com/thread-147-1-1.html
 4.配置redis端口从8001到8009，输入开始端口和结束端口
 配置redis脚本
 https://github.com/aqzt/kjyw/blob/master/redis/redis.sh
-
+!https://aqzt.com/data/attachment/forum/201609/02/130201y6r4fmr6f67ssmf5.png!:https://aqzt.com/thread-147-1-1.html
 5.执行完成，并启动
-
+!https://aqzt.com/data/attachment/forum/201609/02/130202i1zc1frzzf8qyllq.png!:https://aqzt.com/thread-147-1-1.html
 6.检查启动情况
-
+!https://aqzt.com/data/attachment/forum/201609/02/130203zddoc5297oaztznn.png!:https://aqzt.com/thread-147-1-1.html
 7.停止redis服务，端口从8001到8009
-
+!https://aqzt.com/data/attachment/forum/201609/02/130203fet1mo18srr01e8j.png!:https://aqzt.com/thread-147-1-1.html
 8.重新启动redis服务，端口从8001到8009
-
+!https://aqzt.com/data/attachment/forum/201609/02/130203jun18m73h78237tz.png!:https://aqzt.com/thread-147-1-1.html
 
 使用脚本部署分分钟搞定需求，快捷运维！简单 高效 快捷！
