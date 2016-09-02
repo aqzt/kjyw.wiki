@@ -1,3 +1,6 @@
+配置文件参考
+https://github.com/aqzt/kjyw/blob/master/https/www.aqzt.com_https_A.conf
+
 通过https://www.ssllabs.com/ssltest/测试ssl安全性，比如Heartbleed等漏洞。
 
 nginx编译安装openssl最新版本
