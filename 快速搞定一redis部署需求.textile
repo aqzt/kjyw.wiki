@@ -3,7 +3,7 @@
 https://github.com/aqzt/kjyw/blob/master/redis/install.sh
 
 1.上传脚本到服务器
-!https://aqzt.com/data/attachment/forum/201609/02/130200anrp0lyr0nypzkpp.png!:https://aqzt.com/thread-147-1-1.html
+!(https://aqzt.com/data/attachment/forum/201609/02/130200anrp0lyr0nypzkpp.png)!:https://aqzt.com/thread-147-1-1.html
 2.编译安装redis
 
 3.安装完成
