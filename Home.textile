@@ -21,8 +21,8 @@
    （2）编译安装php
    （3）编译安装MYSQL
    （4）安装node.js
-   （3）编译安装MYSQL
-   （4）安装node.js
+   （5）编译安装redis
+   （6）安装ansible
 
 4.数据同步
 
