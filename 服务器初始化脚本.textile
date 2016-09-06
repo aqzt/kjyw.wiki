@@ -1,0 +1,14 @@
+centos6
+https://github.com/aqzt/kjyw/blob/master/linux-init-script/init_centos6.sh
+使用例子
+wget https://github.com/aqzt/kjyw/blob/master/linux-init-script/init_centos6.sh
+bash init_centos6.sh  主机名
+bash init_centos6.sh  test123
+
+centos7
+https://github.com/aqzt/kjyw/blob/master/linux-init-script/init_centos7.sh
+使用例子
+wget hhttps://github.com/aqzt/kjyw/blob/master/linux-init-script/init_centos7.sh
+bash init_centos7.sh  主机名
+bash init_centos7.sh  test123
+
